@@ -1,0 +1,4 @@
+A branch in Git is a separate line of development that allows developers to work on new features, bug fixes, or experiments without affecting the main codebase.
+It helps keep the main branch stable while changes are developed and tested independently. 
+Once the work on a branch is complete and verified, it can be merged back into the main branch. 
+Branches make teamwork easier by allowing multiple people to work on different tasks at the same time without conflicts.
